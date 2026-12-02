@@ -1,0 +1,12 @@
+#if 0
+#ifndef LVGL_ROUTER_CONFIG_H
+#define LVGL_ROUTER_CONFIG_H
+
+#define LVGL_ROUTER_LVGL_INCLUDE "lvgl.h"
+
+#define LVGL_ROUTER_MAX_PAGES (16U)
+
+#define LVGL_ROUTER_MAX_BACK_PAGES (4U)
+
+#endif
+#endif
